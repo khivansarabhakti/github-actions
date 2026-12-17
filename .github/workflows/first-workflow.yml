@@ -1,10 +1,14 @@
-name: First Workflow
-on: workflow_dispatch
+name: Second Workflow
+on: push
 jobs:
-  first-job: 
+  hello-job: 
     runs-on: ubuntu-latest
     steps:  
-      -  name: Hello Github Action
-         run: echo "Hello this is first worklow in github action"
-      -  name: Bye Github Action
-         run: echo "Bye Github Action"
+       - name: "welcome"
+         run: echo "welcome to the code step by step"
+
+  bye-job:
+    runs-on: ubuntu-latest
+    steps:
+       - name: "bye"
+         run: echo "Bye Bye and please like this video"

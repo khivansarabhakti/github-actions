@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:  
       -  name: Hello Github Action
-         run: echo"Hello this is first worklow in github action"
+         run: echo "Hello this is first worklow in github action"
       -  name: Bye Github Action
-         run: echo"Bye Github Action"
+         run: echo "Bye Github Action"
